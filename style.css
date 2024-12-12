@@ -1,0 +1,58 @@
+
+    #ColorTitle {
+    background-color: rgb(155, 48, 29);
+    color: white;
+    border: 3px solid black;
+    margin: 20px;
+    padding: 20px;
+text-align: center;}
+
+#ColorTitle.New_Class { 
+    color: yellow; 
+    background-color: blue;
+
+ }
+
+ #TextBt {
+     background-color: #124d37;
+    border: 3px solid black;
+     border-radius: 50%;
+     color: white;
+      padding: 20px 32px;
+     text-align: center;
+     margin: 20px;
+     display: inline-block;
+      font-size: 16px;
+      margin: 4px 2px;
+      
+     
+    }
+
+#ClassBt {
+    background-color: aquamarine;
+     color: blueviolet;
+     border: 3px solid black;
+     margin: 20px;
+     padding: 20px;
+     width: 110px;
+     height: 110px;
+     
+    }
+
+#RemoveBt {
+    background-color: blueviolet;
+    color: blue; border: 3px solid black;
+     margin: 20px;
+    padding: 20px; 
+    width: 110px;
+    height: 110px; 
+    border-radius: 50%;
+}
+
+
+    
+     
+   
+    
+  
+    
